@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap');
+:root {
+  --bg: #1E1647;
+  --surface: #271D5C;
+  --surface-2: #2F2470;
+  --line: #3D3285;
+  --purple: #614AD3;
+  --purple-light: #9D8FF5;
+  --yellow: #FFFF00;
+  --positive: #4FE0D0;
+  --negative: #FF7AB8;
+  --text: #F4F2FF;
+  --muted: #B4ADE6;
+  --font: 'Lexend', sans-serif;
+}
+html, body, [class*="css"] { font-family: var(--font); font-weight: 300; }
