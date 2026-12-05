@@ -19,13 +19,12 @@ O desafio proposto pelo **Hacklab Glina 2026** foi transformar 12 meses de dados
 
 ## 💡 A Solução
 
-O **Lina Finance** é um dashboard interativo guiado pela **Lina**, nossa assistente de tradução financeira. Ao selecionar o perfil do investidor e o mês desejado, a plataforma responde às três perguntas essenciais do mês em linguagem natural e direta:
+A **Lina Finance** é um dashboard interativo guiado pela **Lina**, nossa assistente de tradução financeira. Ao selecionar o perfil do investidor e o mês desejado, a plataforma responde às três perguntas essenciais do mês em linguagem natural e direta:
 
 1. **Variação Patrimonial:** Quanto o patrimônio fechou no mês e qual foi a diferença absoluta em relação ao fechamento anterior.
 2. **Decomposição Real do Resultado:** Separação exata entre o **efeito do ativo** (variação da cota) e o **efeito do câmbio** (oscilação do dólar), já descontadas as tarifas.
 3. **Aportes vs. Ganhos e Taxas:** Distinção transparente entre o dinheiro novo aportado pelo investidor (que aumenta o saldo, mas não é lucro) e o valor exato cobrado em tarifas.
 
-### 🛡️ Diferencial Técnico: Zero Alucinação & Rastreabilidade Total
 Em aplicações financeiras, erros de cálculo ou textos inventados destroem a confiança do usuário. Por isso, **os textos explicativos do Lina Finance não utilizam IA generativa para calcular ou redigir números**:
 
 - **Motor Baseado em Regras:** Todas as frases do bloco *"Lina explica"* são montadas de forma determinística a partir do cruzamento matemático das bases de dados.
