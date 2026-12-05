@@ -55,7 +55,7 @@ Explore a interface e o fluxo completo do dashboard no Figma:
 
 ## 🚀 Como Executar o Projeto
 
-*(Adapte os comandos abaixo conforme a linguagem/framework utilizado no seu repositório)*
+
 
 ```bash
 # 1. Clone este repositório
