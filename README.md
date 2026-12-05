@@ -64,7 +64,15 @@ git clone [https://github.com/gabesntgo/Hacklab-Glina.git](https://github.com/ga
 # 2. Acesse a pasta do projeto
 cd Hacklab-Glina
 
-# 3. Instale as dependências e execute a aplicação
-# Exemplo Python / Streamlit ou Backend:
+# 3. (Opcional) Crie e ative um ambiente virtual
+python -m venv .venv
+# No Windows:
+.venv\Scripts\activate
+# No Linux/macOS:
+source .venv/bin/activate
+
+# 4. Instale as dependências
 pip install -r requirements.txt
-python main.py
+
+# 5. Execute o dashboard Streamlit
+streamlit run app.py
